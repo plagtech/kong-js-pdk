@@ -250,5 +250,5 @@ module.exports = {
   ],
 
   Version: "1.0.0",
-  Priority: 900, // Run after auth plugins (1000+) but before rate limiting (901)
+  Priority: 902, // Run before rate limiting (901) but after auth plugins (1000+)
 };
